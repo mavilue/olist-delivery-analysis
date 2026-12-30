@@ -4,6 +4,10 @@ How much do late deliveries hurt customer reviews, and where should the company 
 
 Analysis of about 100k orders from Olist, a Brazilian e-commerce marketplace, using Python, PostgreSQL and SQL.
 
+**[View the live dashboard](https://mavilue-olist-delivery.streamlit.app/)**
+
+![Dashboard](images/dashboard.png)
+
 ## Key findings
 
 **Late** = delivered after the estimated date.
@@ -39,3 +43,10 @@ python src/load_data.py
 ```
 
 4. Run the queries in the `sql/` folder.
+
+5. Export the dashboard data and run the app:
+
+```
+python src/export_dashboard_data.py
+streamlit run dashboard/app.py
+```

@@ -30,6 +30,7 @@ Analysis of about 100k orders from Olist, a Brazilian e-commerce marketplace, us
 
 - The data shows correlation, not proof that delays cause low scores.
 - The dataset does not identify the carrier or the reason for each delay.
+- The dashboard averages reviews per order, while the SQL queries count each review, so scores may differ by 0.01.
 
 ## How to run
 
